@@ -1,5 +1,17 @@
 # Mory
 
+## Problem
+
+The built-in memory systems in Claude and ChatGPT are cringe af and often create more problems than they solve. Most memories are redundant, inaccurate, or never accessed, leading models to generate slop instead of useful context.
+
+- **Forced Contextual Bias** — Old memories can trap a model in a specific, incorrect, or unhealthy view of the user. When the model keeps pulling in the same old context, it can make answers less objective and less open to new information.
+- **Redundancy and Maintenance** — The same information is often copied into memory files and project documentation such as *agent.md*. This creates a split-brain problem: code changes may not update the memory, leaving stale or misleading context behind.
+- **Inefficiency** — These systems often save far more information than they ever retrieve or use. The agent spends effort writing memories that do not meaningfully improve future answers.
+
+---
+
+Mory is built to solve these problems:
+
 **A transparent, privacy-first, self-hosted memory layer for AI agents.**
 Runs entirely on your own hardware with local models. Remembers text *and* images. Nothing leaves your machine.
 
