@@ -28,3 +28,4 @@
 - Do not add code comments, except license headers, public API docs,
   required tool directives, and unavoidable external constraints
   with an upstream URL.
+- Avoid emojis in docs and technical specs.
